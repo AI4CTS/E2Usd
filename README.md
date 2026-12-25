@@ -80,3 +80,15 @@ Our gratitude extends to the authors of the following studies for making their d
 - [USCHAD](https://doi.org/10.1145/2370216.2370438)
 
 Special thanks are also due to [Prof. Eamonn Keogh](https://www.cs.ucr.edu/~eamonn/) for his valuable feedback on our work.
+
+## License
+
+The original E2Usd source code is available under the [MIT License](LICENSE).
+Portions adapted from [Time2State](https://github.com/Lab-ANT/Time2State)
+are also licensed under MIT (Copyright © 2022 Chengyu Wang).
+
+Third-party code retains its original terms. In particular,
+[`E2USD/networks/__init__.py`](E2USD/networks/__init__.py) is licensed under
+[Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+The MIT grant does not extend to third-party baselines, datasets, or the
+accompanying papers and supplementary PDFs.
